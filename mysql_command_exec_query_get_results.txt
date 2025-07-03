@@ -1,0 +1,3 @@
+
+mysqlsh root@localhost/sakila -e "select count(*) from rental;" > mysql_output.txt
+
